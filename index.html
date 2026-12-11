@@ -4,39 +4,184 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>NASA Space Explorer</title>
 </head>
 
 <body>
 
+    <center>
+        <h1>🚀 NASA Space Explorer</h1>
+        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Officiis quibusdam commodi eligendi quae
+            praesentium?</p>
+    </center>
+
+    <hr>
+
+    <!-- About NASA Section -->
+    <center>
+        <h2>About NASA</h2>
+    </center>
+    <table border="1" width="100%" cellpadding="12" cellspacing="0">
+        <tr>
+            <td width="35%" align="center">
+                <img width="300"
+                    src="https://upload.wikimedia.org/wikipedia/commons/2/25/Nasa-logo.gif?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original"
+                    alt="NASA Logo">
+            </td>
+            <td width="65%">
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Amet dignissimos quam molestias error nobis
+                    odit quo voluptatum, quis iusto, eum ullam a explicabo dicta placeat recusandae quibusdam maiores
+                    laudantium eos.</p>
+                <br>
+                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Delectus, voluptatibus atque? Officia a
+                    culpa, illo praesentium amet mollitia blanditiis voluptates quaerat cupiditate, aut doloribus. Eius
+                    consequuntur sunt quo facilis quia?</p>
+                <br>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Tempore deleniti iusto tempora.</p>
+            </td>
+        </tr>
+    </table>
+
+    <br>
+
+    <!-- Gallery Section -->
+    <center>
+        <h2>Mission Gallery</h2>
+    </center>
+    <table border="1" width="100%" cellpadding="10" cellspacing="0">
+        <tr>
+            <td align="center">
+                <img width="220"
+                    src="https://upload.wikimedia.org/wikipedia/commons/2/25/Nasa-logo.gif?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original"
+                    alt="Gallery Item 1">
+                <p><b>Mission 01</b></p>
+            </td>
+            <td align="center">
+                <img width="220"
+                    src="https://upload.wikimedia.org/wikipedia/commons/2/25/Nasa-logo.gif?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original"
+                    alt="Gallery Item 2">
+                <p><b>Mission 02</b></p>
+            </td>
+            <td align="center">
+                <img width="220"
+                    src="https://upload.wikimedia.org/wikipedia/commons/2/25/Nasa-logo.gif?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original"
+                    alt="Gallery Item 3">
+                <p><b>Mission 03</b></p>
+            </td>
+            <td align="center">
+                <img width="220"
+                    src="https://upload.wikimedia.org/wikipedia/commons/2/25/Nasa-logo.gif?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original"
+                    alt="Gallery Item 4">
+                <p><b>Mission 04</b></p>
+            </td>
+        </tr>
+    </table>
+
+    <br>
+
+    <!-- Crew & Directory Table -->
+    <center>
+        <h2>Astronaut & Contact Directory</h2>
+    </center>
+    <table border="1" width="100%" cellpadding="10" cellspacing="0">
+        <tr>
+            <th>Name</th>
+            <th>Age</th>
+            <th>Address</th>
+            <th>Phone</th>
+        </tr>
+        <tr>
+            <td>John Doe</td>
+            <td>30</td>
+            <td>123 Main St</td>
+            <td>555-1234</td>
+        </tr>
+        <tr>
+            <td colspan="4" align="center"><b>Special Guest: Jane Smith</b></td>
+        </tr>
+        <tr>
+            <td>Bob Johnson</td>
+            <td>40</td>
+            <td>789 Oak St</td>
+            <td>555-9012</td>
+        </tr>
+    </table>
+
+    <br>
+
+    <!-- Sample Code & Details -->
+    <center>
+        <h2>Sample Launch Code</h2>
+    </center>
+    <details>
+        <summary><b>Click here to see the code</b></summary>
+        <pre>
+class Example {
+    public static void main(String[] args) {
+        System.out.println("Hello, World!");
+    }
+}
+        </pre>
+        <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Officiis quibusdam commodi eligendi quae
+            praesentium? Tempore deleniti iusto tempora. Doloremque, inventore. Sapiente id odio nihil rerum explicabo
+            quia voluptatibus quis quasi.
+        </p>
+    </details>
+
+    <br>
+
+    <!-- FAQ Section -->
+    <center>
+        <h2>FAQ</h2>
+    </center>
+    <details>
+        <summary><b>What does NASA do exactly?</b></summary>
+        <p>NASA (National Aeronautics and Space Administration) is a United States government agency that is responsible
+            for the civilian space program as well as aeronautics and space research.</p>
+    </details>
+
+    <br>
+    <hr>
+
+    <!-- Registration & Launch Form -->
+    <center>
+        <h2>Mission Registration Form</h2>
+        <form>
+            <p>
+                <label><b>Select Explorer:</b></label>
+                <select name="explorer" id="explorer">
+                    <option value="amal">Amal</option>
+                    <option value="saman">Saman</option>
+                    <option value="namal">Namal</option>
+                    <option value="kamal">Kamal</option>
+                </select>
+            </p>
+
+            <p>
+                <input type="text" placeholder="Enter your name">
+            </p>
+
+            <p>
+                <input type="password" placeholder="Enter your password">
+            </p>
+
+            <p>
+                <label><b>Launch Date & Time:</b></label><br>
+                <input type="datetime-local">
+            </p>
+
+            <p>
+                <label><b>Thruster Power Level:</b></label><br>
+                <input type="range" min="0" max="100" value="50">
+            </p>
+
+            <p>
+                <input type="button" value="Submit">
+            </p>
+        </form>
+    </center>
+
 </body>
-<select name="" id="">
-    <option value="">AA</option>
-    <option value="">BB</option>
-    <option value="">CC</option>
-    <option value="">DD</option>
-</select>
-<br><br><br><br>
-<p>Lorem ipsum dolor sit.</p>
-<p>Lorem ipsum dolor sit.</p>
-<p>Lorem ipsum dolor sit.</p>
-<p>Lorem ipsum dolor sit.</p>
-
-<pre>
-    class Example {
-                        public static void main(String[] args) {
-                System.out.println("Hello, World!");
-            }
-        }
-</pre>
-
-<details>
-    <summary>Click here to see the code</summary>
-    <p>
-        Lorem ipsum dolor sit amet consectetur adipisicing elit. Officiis quibusdam commodi eligendi quae
-        praesentium? Tempore deleniti iusto tempora. Doloremque, inventore. Sapiente id odio nihil rerum explicabo
-        quia voluptatibus quis quasi.
-    </p>
-</details>
 
 </html>
